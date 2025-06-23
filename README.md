@@ -7,7 +7,7 @@ I am a second-year BTech student at **NIT Goa**, passionate about programming.
 ## 🎓 About Me
 - Currently learning **Data Structures & Algorithms (DSA)** and **Web Development**  
 - Proficient in **C** and **C++** programming languages  
-- Skilled in frontend technologies: **JavaScript**, **HTML5**, **CSS3**, **Tailwind CSS**  
+- Skilled in frontend technologies: **JavaScript**, **HTML5**, **CSS3**. 
 
 
 ---
