@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Damodar%20Lokapure&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Machine%20Learning%20%E2%80%A2%20Deep%20Learning%20%E2%80%A2%20AI%20Engineering&descSize=17&descAlignY=57" alt="Damodar Lokapure" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Damodar%20Lokapure&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20%E2%80%A2%20MERN%20Full%20Stack%20%E2%80%A2%20Backend%20Architecture&descSize=17&descAlignY=57" alt="Damodar Lokapure" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=600&lines=CSE+Student+%40+NIT+Goa;Building+end-to-end+ML+systems;From+raw+data+to+deployed+APIs;Exploring+LLMs%2C+RAG+and+AI+Agents" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=600&lines=CSE+Student+%40+NIT+Goa;MERN+Full+Stack+Developer;Building+end-to-end+ML+systems;From+raw+data+to+deployed+APIs;Exploring+LLMs%2C+RAG+and+AI+Agents" alt="Typing introduction" />
 
 <br />
 
@@ -13,30 +13,30 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a third-year **Computer Science and Engineering** student at **NIT Goa**, focused on **Machine Learning, Deep Learning and AI Engineering**.
+I'm a third-year **Computer Science and Engineering** student at **NIT Goa**, with **MERN full-stack** and **backend architecture** skills, currently learning **Machine Learning, Deep Learning and end-to-end ML development**.
 
-I enjoy building practical AI systems across the full lifecycle: data preprocessing, model development, API design and deployment.
+I enjoy building complete applications, from React interfaces and backend services to data preprocessing, model development and deployment.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔭 Currently Building</h3>
+      <h3>Currently Building</h3>
       End-to-end machine learning projects that go beyond the notebook.
     </td>
     <td width="50%" valign="top">
-      <h3>🌱 Currently Learning</h3>
-      Serving and containerising ML models with FastAPI and Docker.
+      <h3>Currently Learning</h3>
+      Machine Learning, Deep Learning and end-to-end ML, including deployment with FastAPI and Docker.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Exploring</h3>
-      Machine Learning and Deep Learning.
+      <h3>Full Stack</h3>
+      MERN stack development and backend architecture.
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 Interested In</h3>
+      <h3>Interested In</h3>
       LLM applications, RAG systems and AI agents.
     </td>
   </tr>
@@ -44,7 +44,7 @@ I enjoy building practical AI systems across the full lifecycle: data preprocess
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -74,18 +74,22 @@ I enjoy building practical AI systems across the full lifecycle: data preprocess
 ![LLM APIs](https://img.shields.io/badge/LLM%20APIs-495057?style=for-the-badge)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-5F3DC4?style=for-the-badge)
 
-### Backend, Deployment and Tools
+### Full Stack (MERN)
 
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,linux,bash" alt="FastAPI, Docker, Git, GitHub, Linux, Bash" />
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,html,css,tailwind" alt="MongoDB, Express, React, Node.js, HTML, CSS, Tailwind CSS" />
 
-### Web Development
+### Backend Architecture
 
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="HTML, CSS, React, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb" alt="Node.js, Express, FastAPI, MongoDB" />
+
+### Deployment and Tools
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,bash" alt="Docker, Git, GitHub, Linux, Bash" />
 
 </div>
 
 <!--
-## 📌 Featured Projects
+## Featured Projects
 Remove these comment markers once you've filled in real projects.
 
 | Project | What it does | Stack | Result |
@@ -96,7 +100,7 @@ Remove these comment markers once you've filled in real projects.
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -115,7 +119,7 @@ Remove these comment markers once you've filled in real projects.
 
 <div align="center">
 
-### 🤝 Let's Connect
+### Let's Connect
 
 I'm open to **AI/ML internships** and collaboration on interesting projects.
 
