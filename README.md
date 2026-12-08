@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Damodar%20Lokapure&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20%E2%80%A2%20MERN%20Full%20Stack%20%E2%80%A2%20Backend%20Architecture&descSize=17&descAlignY=57" alt="Damodar Lokapure" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Damodar%20Lokapure&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20%E2%80%A2%20MERN%20Full%20Stack&descSize=17&descAlignY=57" alt="Damodar Lokapure" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=600&lines=CSE+Student+%40+NIT+Goa;MERN+Full+Stack+Developer;Building+end-to-end+ML+systems;From+raw+data+to+deployed+APIs;Exploring+LLMs%2C+RAG+and+AI+Agents" alt="Typing introduction" />
 
@@ -15,7 +15,7 @@
 
 ## About Me
 
-I'm a third-year **Computer Science and Engineering** student at **NIT Goa**, with **MERN full-stack** and **backend architecture** skills, currently learning **Machine Learning, Deep Learning and end-to-end ML development**.
+I'm a third-year **Computer Science and Engineering** student at **NIT Goa**, with **MERN full-stack** skills, currently learning **Machine Learning, Deep Learning and end-to-end ML development**.
 
 I enjoy building complete applications, from React interfaces and backend services to data preprocessing, model development and deployment.
 
@@ -33,7 +33,7 @@ I enjoy building complete applications, from React interfaces and backend servic
   <tr>
     <td width="50%" valign="top">
       <h3>Full Stack</h3>
-      MERN stack development and backend architecture.
+      MERN stack development, from frontend to backend.
     </td>
     <td width="50%" valign="top">
       <h3>Interested In</h3>
@@ -78,13 +78,9 @@ I enjoy building complete applications, from React interfaces and backend servic
 
 <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,html,css,tailwind" alt="MongoDB, Express, React, Node.js, HTML, CSS, Tailwind CSS" />
 
-### Backend Architecture
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb" alt="Node.js, Express, FastAPI, MongoDB" />
-
 ### Deployment and Tools
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,bash" alt="Docker, Git, GitHub, Linux, Bash" />
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,linux,bash" alt="FastAPI, Docker, Git, GitHub, Linux, Bash" />
 
 </div>
 
